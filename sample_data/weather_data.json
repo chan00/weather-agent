@@ -1,0 +1,106 @@
+{
+  "cities": {
+    "new_york": {
+      "name": "New York",
+      "country": "USA",
+      "current": {
+        "temperature_celsius": 12,
+        "humidity_percent": 65,
+        "wind_speed_kmh": 18,
+        "condition": "Partly Cloudy",
+        "uv_index": 4,
+        "visibility_km": 14
+      },
+      "forecast": [
+        {"day": "Tomorrow", "high": 15, "low": 8, "condition": "Sunny", "rain_chance_percent": 10},
+        {"day": "Day After", "high": 13, "low": 7, "condition": "Cloudy", "rain_chance_percent": 40},
+        {"day": "In 3 Days", "high": 10, "low": 5, "condition": "Rain", "rain_chance_percent": 80}
+      ]
+    },
+    "london": {
+      "name": "London",
+      "country": "UK",
+      "current": {
+        "temperature_celsius": 9,
+        "humidity_percent": 78,
+        "wind_speed_kmh": 22,
+        "condition": "Overcast",
+        "uv_index": 2,
+        "visibility_km": 10
+      },
+      "forecast": [
+        {"day": "Tomorrow", "high": 11, "low": 6, "condition": "Light Rain", "rain_chance_percent": 60},
+        {"day": "Day After", "high": 10, "low": 5, "condition": "Cloudy", "rain_chance_percent": 45},
+        {"day": "In 3 Days", "high": 12, "low": 7, "condition": "Partly Cloudy", "rain_chance_percent": 20}
+      ]
+    },
+    "tokyo": {
+      "name": "Tokyo",
+      "country": "Japan",
+      "current": {
+        "temperature_celsius": 18,
+        "humidity_percent": 55,
+        "wind_speed_kmh": 12,
+        "condition": "Sunny",
+        "uv_index": 6,
+        "visibility_km": 20
+      },
+      "forecast": [
+        {"day": "Tomorrow", "high": 20, "low": 14, "condition": "Sunny", "rain_chance_percent": 5},
+        {"day": "Day After", "high": 19, "low": 13, "condition": "Partly Cloudy", "rain_chance_percent": 15},
+        {"day": "In 3 Days", "high": 17, "low": 12, "condition": "Cloudy", "rain_chance_percent": 35}
+      ]
+    },
+    "mumbai": {
+      "name": "Mumbai",
+      "country": "India",
+      "current": {
+        "temperature_celsius": 32,
+        "humidity_percent": 72,
+        "wind_speed_kmh": 14,
+        "condition": "Hazy",
+        "uv_index": 9,
+        "visibility_km": 8
+      },
+      "forecast": [
+        {"day": "Tomorrow", "high": 33, "low": 26, "condition": "Partly Cloudy", "rain_chance_percent": 20},
+        {"day": "Day After", "high": 34, "low": 27, "condition": "Sunny", "rain_chance_percent": 10},
+        {"day": "In 3 Days", "high": 31, "low": 25, "condition": "Thunderstorm", "rain_chance_percent": 70}
+      ]
+    },
+    "sydney": {
+      "name": "Sydney",
+      "country": "Australia",
+      "current": {
+        "temperature_celsius": 22,
+        "humidity_percent": 60,
+        "wind_speed_kmh": 16,
+        "condition": "Sunny",
+        "uv_index": 7,
+        "visibility_km": 18
+      },
+      "forecast": [
+        {"day": "Tomorrow", "high": 24, "low": 18, "condition": "Sunny", "rain_chance_percent": 5},
+        {"day": "Day After", "high": 23, "low": 17, "condition": "Partly Cloudy", "rain_chance_percent": 15},
+        {"day": "In 3 Days", "high": 21, "low": 16, "condition": "Showers", "rain_chance_percent": 55}
+      ]
+    },
+    "paris": {
+      "name": "Paris",
+      "country": "France",
+      "current": {
+        "temperature_celsius": 11,
+        "humidity_percent": 70,
+        "wind_speed_kmh": 20,
+        "condition": "Light Rain",
+        "uv_index": 3,
+        "visibility_km": 12
+      },
+      "forecast": [
+        {"day": "Tomorrow", "high": 13, "low": 7, "condition": "Cloudy", "rain_chance_percent": 35},
+        {"day": "Day After", "high": 14, "low": 8, "condition": "Partly Cloudy", "rain_chance_percent": 20},
+        {"day": "In 3 Days", "high": 15, "low": 9, "condition": "Sunny", "rain_chance_percent": 10}
+      ]
+    }
+  }
+}
